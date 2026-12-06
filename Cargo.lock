@@ -175,7 +175,7 @@ dependencies = [
 
 [[package]]
 name = "df-papertrade-core"
-version = "0.0.14-beta"
+version = "1.0.0"
 dependencies = [
  "df-hyperliquid-core",
  "serde",
