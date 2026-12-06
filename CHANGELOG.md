@@ -2,6 +2,10 @@
 
 All notable changes to df-papertrade-core.
 
+## 1.0.1
+
+- Accepts df-hyperliquid-core 1.x as well as 0.2 (`>=0.2.2, <2`), so a program that depends on df-hyperliquid-core 1.0 and on this crate builds one copy of it. Nothing in this crate's API changed.
+
 ## 1.0.0
 
 - First stable release. The API is the same as 0.0.14-beta.

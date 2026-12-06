@@ -156,9 +156,9 @@ dependencies = [
 
 [[package]]
 name = "df-hyperliquid-core"
-version = "0.2.2"
+version = "1.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8d11c7f19af3a12956662b13b1c16cd20dc808aa33768bcaf025791689273904"
+checksum = "2feb34a398c0c411aa23414dc5c4c96b9bda3029fb60f8d55bfe8e8061a473cc"
 dependencies = [
  "futures-util",
  "getrandom 0.2.17",
@@ -169,13 +169,15 @@ dependencies = [
  "serde_json",
  "thiserror",
  "tokio",
+ "tokio-rustls",
  "tokio-tungstenite",
+ "webpki-roots 1.0.9",
  "zeroize",
 ]
 
 [[package]]
 name = "df-papertrade-core"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "df-hyperliquid-core",
  "serde",
